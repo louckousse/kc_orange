@@ -1,0 +1,9 @@
+# MCU name
+MCU = RP2040
+
+BOOTLOADER = rp2040
+
+#RP2040 Options
+ALLOW_WARNINGS = yes
+
+SERIAL_DRIVER = vendor

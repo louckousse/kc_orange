@@ -1,0 +1,28 @@
+{
+    "keyboard_name": "kc_orange",
+    "manufacturer": "FlatBrains!",
+    "maintener": "louckousse",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "audio": false,
+        "backlight": false,
+        "bootmagic": true,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true,
+        "rgblight": false
+    },
+    "matrix_pins": {
+        "cols": ["GP0", "GP1", "GP2", "GP3", "GP4", "GP5", "GP7", "GP17", "GP11", "GP12", "GP13", "GP19", "GP18", "GP14", "GP15"],
+        "rows": [ "GP10", "GP9", "GP8", "GP6", "GP20" ]
+    },
+    "usb": {
+        "pid": "0x1962",
+        "vid": "0x2000",
+        "device_version": "0.0.1"
+    }
+}
